@@ -1,0 +1,28 @@
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.exe
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.deps.json
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.runtimeconfig.json
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.dll
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.pdb
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.AssemblyInfoInputs.cache
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.AssemblyInfo.cs
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.csproj.CoreCompileInputs.cache
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.dll
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\obj\Debug\net8.0\refint\SmartLearn.Console.dll
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.pdb
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.genruntimeconfig.cache
+C:\Users\maria\source\repos\SmartLearn.Console\SmartLearn.Console\obj\Debug\net8.0\ref\SmartLearn.Console.dll
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.exe
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.deps.json
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.runtimeconfig.json
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.dll
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\bin\Debug\net8.0\SmartLearn.Console.pdb
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.AssemblyInfoInputs.cache
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.AssemblyInfo.cs
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.csproj.CoreCompileInputs.cache
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.dll
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\obj\Debug\net8.0\refint\SmartLearn.Console.dll
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.pdb
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\obj\Debug\net8.0\SmartLearn.Console.genruntimeconfig.cache
+C:\Users\maria\source\repos\Projects\GCMP\Month 1\SmartLearn\SmartLearn.Console\obj\Debug\net8.0\ref\SmartLearn.Console.dll
